@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/Azure/AzurePublicDataset/releases/download/dataset-functions-2019/azurefunctions_dataset2019_azurefunctions-dataset2019.tar.xz",
+  "sha256": "aff8b3ca7240a41a109e4ee598e0a96e45fcb92e7b8395ac19cb3748cd260d89",
+  "aggregate": "0d2da3cfcda7ee206f853afcd33297999aa983296a876fe9ca7aff5d2c1c59ec",
+  "function_days": {
+    "1": 46412,
+    "2": 46889,
+    "3": 47081,
+    "4": 47527,
+    "5": 46657,
+    "6": 36429,
+    "7": 36031,
+    "8": 46998,
+    "9": 47659,
+    "10": 48405,
+    "11": 48105,
+    "12": 47188,
+    "13": 36676,
+    "14": 36488
+  },
+  "totals": {
+    "event": 3865085216,
+    "http": 2812026070,
+    "orchestration": 175030507,
+    "others": 15224807,
+    "queue": 5302768855,
+    "storage": 97752701,
+    "timer": 227922690
+  }
+}

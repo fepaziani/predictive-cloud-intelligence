@@ -1,0 +1,10 @@
+name: predictive-cloud
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8012:8000"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
